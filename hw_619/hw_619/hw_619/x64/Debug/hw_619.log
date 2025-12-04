@@ -1,0 +1,4 @@
+﻿  Main.c
+C:\Users\jeiyi\Desktop\hw_1204\hw_1204\hw_619\source\Main.c(20,11): warning C4244: '函式': 將 'time_t' 轉換為 'unsigned int'，由於類型不同，可能導致資料遺失
+C:\Users\jeiyi\Desktop\hw_1204\hw_1204\hw_619\source\Main.c(47,26): warning C4244: '函式': 將 'double' 轉換為 'int'，由於類型不同，可能導致資料遺失
+  hw_619.vcxproj -> C:\Users\jeiyi\Desktop\hw_1204\hw_1204\hw_619\hw_619\x64\Debug\hw_619.exe
